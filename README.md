@@ -10,7 +10,7 @@
 
 **Model Output**
 
-![Output Mask](Output mask men.png)
+![Output Mask](output_mask_men.png)
 
 ---
 
@@ -22,7 +22,7 @@
 
 **Model Output**
 
-![Output No Mask](Output without mask men.png)
+![Output No Mask](output_without_mask_men.png)
 
 ---
 
